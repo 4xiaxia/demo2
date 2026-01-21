@@ -1,0 +1,299 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ========================================
+   🌸 Claymorphism Pastel Theme
+   ======================================== */
+
+@layer base {
+  /* Default Light Theme - Pastel Claymorphism */
+  :root {
+    /* Pastel Base Colors */
+    --baby-blue: 167 210 243;      /* #A7D2F3 */
+    --lavender: 219 167 243;       /* #DBA7F3 */
+    --mint: 167 243 208;           /* #A7F3D0 */
+    --glaze-red: 243 112 112;      /* #F37070 */
+    --soft-peach: 255 218 185;     /* #FFDAB9 */
+    --cream: 255 253 208;          /* #FFFBD0 */
+
+    /* Background */
+    --background: 40 100% 97%;     /* Warm cream background */
+    --foreground: 240 10% 25%;     /* Soft dark text */
+
+    /* Cards - Claymorphism effect */
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 25%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 25%;
+
+    /* Primary - Soft blue */
+    --primary: 199 89% 48%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary - Lavender */
+    --secondary: 270 70% 85%;
+    --secondary-foreground: 270 40% 20%;
+
+    /* Muted - Soft gray */
+    --muted: 240 20% 92%;
+    --muted-foreground: 240 10% 45%;
+
+    /* Accent - Mint */
+    --accent: 150 70% 80%;
+    --accent-foreground: 150 50% 20%;
+
+    /* Destructive */
+    --destructive: 0 72% 67%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Border */
+    --border: 240 30% 88%;
+
+    /* Input */
+    --input: 240 30% 88%;
+
+    /* Ring */
+    --ring: 199 89% 48%;
+
+    /* Radius - Softer */
+    --radius: 1.5rem;
+
+    /* Charts - Pastel palette */
+    --chart-1: 199 89% 48%;
+    --chart-2: 270 70% 65%;
+    --chart-3: 150 70% 55%;
+    --chart-4: 40 90% 75%;
+    --chart-5: 340 80% 70%;
+
+    /* Sidebar */
+    --sidebar-background: 40 100% 95%;
+    --sidebar-foreground: 240 10% 30%;
+    --sidebar-primary: 199 89% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 270 60% 85%;
+    --sidebar-accent-foreground: 270 40% 20%;
+    --sidebar-border: 240 30% 85%;
+    --sidebar-ring: 199 89% 48%;
+  }
+
+  /* Dark Theme - Soft Pastel */
+  .dark {
+    --background: 240 15% 10%;
+    --foreground: 240 20% 95%;
+
+    --card: 240 15% 12%;
+    --card-foreground: 240 20% 95%;
+
+    --popover: 240 15% 12%;
+    --popover-foreground: 240 20% 95%;
+
+    --primary: 199 89% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 270 50% 35%;
+    --secondary-foreground: 270 70% 90%;
+
+    --muted: 240 15% 20%;
+    --muted-foreground: 240 10% 65%;
+
+    --accent: 150 50% 40%;
+    --accent-foreground: 150 70% 90%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 15% 20%;
+    --input: 240 15% 20%;
+    --ring: 199 89% 60%;
+
+    --chart-1: 199 89% 60%;
+    --chart-2: 270 60% 55%;
+    --chart-3: 150 50% 50%;
+    --chart-4: 40 70% 55%;
+    --chart-5: 340 60% 55%;
+
+    --sidebar-background: 240 15% 8%;
+    --sidebar-foreground: 240 20% 90%;
+    --sidebar-primary: 199 89% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 270 50% 30%;
+    --sidebar-accent-foreground: 270 70% 90%;
+    --sidebar-border: 240 15% 15%;
+    --sidebar-ring: 199 89% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    /* Soft background texture */
+    background-image:
+      radial-gradient(at 40% 20%, hsla(199, 89%, 48%, 0.1) 0px, transparent 50%),
+      radial-gradient(at 80% 0%, hsla(270, 70%, 65%, 0.1) 0px, transparent 50%),
+      radial-gradient(at 0% 50%, hsla(150, 70%, 55%, 0.1) 0px, transparent 50%);
+    background-attachment: fixed;
+  }
+}
+
+/* ========================================
+   🫧 Claymorphism CSS Utilities
+   ======================================== */
+
+@layer utilities {
+  /* Soft claymorphism card */
+  .clay-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow:
+      8px 8px 32px rgba(167, 210, 243, 0.3),
+      -8px -8px 32px rgba(255, 255, 255, 0.8),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.3);
+  }
+
+  .dark .clay-card {
+    background: rgba(30, 30, 40, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow:
+      8px 8px 32px rgba(0, 0, 0, 0.4),
+      -8px -8px 32px rgba(60, 60, 80, 0.2),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+  }
+
+  /* Soft rounded buttons */
+  .clay-button {
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(240, 240, 250, 0.8));
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: var(--radius);
+    box-shadow:
+      4px 4px 16px rgba(167, 210, 243, 0.4),
+      -4px -4px 16px rgba(255, 255, 255, 0.9),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+  }
+
+  .clay-button:hover {
+    transform: translateY(-2px);
+    box-shadow:
+      6px 6px 20px rgba(167, 210, 243, 0.5),
+      -6px -6px 20px rgba(255, 255, 255, 1),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.4);
+  }
+
+  .clay-button:active {
+    transform: translateY(0);
+    box-shadow:
+      2px 2px 8px rgba(167, 210, 243, 0.3),
+      -2px -2px 8px rgba(255, 255, 255, 0.8),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.2);
+  }
+
+  .dark .clay-button {
+    background: linear-gradient(145deg, rgba(50, 50, 70, 0.9), rgba(30, 30, 50, 0.8));
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow:
+      4px 4px 16px rgba(0, 0, 0, 0.5),
+      -4px -4px 16px rgba(60, 60, 80, 0.3),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+  }
+
+  .dark .clay-button:hover {
+    box-shadow:
+      6px 6px 20px rgba(0, 0, 0, 0.6),
+      -6px -6px 20px rgba(60, 60, 80, 0.4),
+      inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+  }
+
+  /* Input fields */
+  .clay-input {
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: var(--radius);
+    box-shadow:
+      inset 3px 3px 8px rgba(167, 210, 243, 0.2),
+      inset -3px -3px 8px rgba(255, 255, 255, 0.8);
+    transition: all 0.3s ease;
+  }
+
+  .clay-input:focus {
+    outline: none;
+    border-color: rgba(199, 89%, 48%, 0.5);
+    box-shadow:
+      inset 3px 3px 8px rgba(167, 210, 243, 0.2),
+      inset -3px -3px 8px rgba(255, 255, 255, 0.8),
+      0 0 0 3px rgba(199, 89%, 48%, 0.2);
+  }
+
+  .dark .clay-input {
+    background: rgba(40, 40, 60, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow:
+      inset 3px 3px 8px rgba(0, 0, 0, 0.4),
+      inset -3px -3px 8px rgba(60, 60, 80, 0.2);
+  }
+
+  /* Soft status indicators */
+  .status-idle {
+    background: linear-gradient(135deg, #A7D2F3, #DBA7F3);
+  }
+
+  .status-recording {
+    background: linear-gradient(135deg, #F37070, #FF8A8A);
+    animation: pulse-red 2s ease-in-out infinite;
+  }
+
+  .status-processing {
+    background: linear-gradient(135deg, #DBA7F3, #A7D2F3);
+    animation: pulse-lavender 2s ease-in-out infinite;
+  }
+
+  .status-playing {
+    background: linear-gradient(135deg, #A7F3D0, #A7D2F3);
+    animation: pulse-mint 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse-red {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.8; transform: scale(0.98); }
+  }
+
+  @keyframes pulse-lavender {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.85; transform: scale(0.99); }
+  }
+
+  @keyframes pulse-mint {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.9; transform: scale(0.98); }
+  }
+}
+
+/* ========================================
+   🎨 Smooth Transitions
+   ======================================== */
+
+* {
+  transition: background-color 0.3s ease, border-color 0.3s ease, color 0.2s ease;
+}
+
+/* Smooth page transitions */
+.page-transition {
+  animation: fadeSlideIn 0.4s ease-out;
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
